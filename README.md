@@ -3,12 +3,6 @@
 A simple **Java-based currency converter** that converts between multiple currencies using predefined exchange rates.  
 This project was created as part of a Java learning exercise to practice **Object-Oriented Programming (OOP)**, data structures, and clean code design.
 
-# Project structure
-currency-converter/
-└── src/
-    └── currencyConverter/
-        ├── Currency.java   # Currency model and conversion logic
-        └── Main.java       # Program entry point
 
 #Tech Stack 
 - Java 17+
